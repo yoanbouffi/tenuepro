@@ -96,7 +96,7 @@ export default function Home() {
       {/* ── Ouverture : photo plein cadre + devis rapide ─────────────── */}
       <section className="bg-white px-3 pt-[76px] sm:px-4">
         <div className="relative mx-auto max-w-[1400px] overflow-hidden rounded-[28px] bg-indigo-deep">
-          <img src="/images/hero-equipe.webp" alt="Équipe en polos marine brodés au logo de l’entreprise, devant une case créole à La Réunion"
+          <img src="/images/hero-equipe.webp" alt="Équipe en polos marine brodés au logo de l’entreprise, à La Réunion"
             className="absolute inset-0 h-full w-full object-cover object-[62%_35%]" fetchpriority="high" />
           <div className="absolute inset-0 bg-gradient-to-r from-[#120c3f]/90 via-[#120c3f]/55 to-transparent" aria-hidden="true" />
           <div className="relative flex min-h-[620px] flex-col justify-end px-6 pb-8 pt-28 sm:px-10 md:min-h-[680px] md:px-14 md:pb-12">
