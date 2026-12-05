@@ -297,7 +297,6 @@ export default function Devis() {
         <div className="wrap flex min-h-[70vh] items-center justify-center py-16">
           <div className="relative w-full max-w-xl rounded-2xl bg-white p-10 text-center shadow-sm">
             <span className="stitch-frame" aria-hidden="true" />
-            <p className="eyebrow">Demande envoyée</p>
             <h1 className="mt-3 font-display text-3xl font-extrabold text-indigo">Merci {form.prenom}.</h1>
             <p className="lead mt-4">
               Nous étudions votre projet et revenons vers vous avec un devis détaillé et une maquette, à l’adresse <strong className="text-ink">{form.email}</strong>.
@@ -315,8 +314,7 @@ export default function Devis() {
   return (
     <section className="bg-paper pt-16" ref={topRef}>
       <div className="wrap py-10 md:py-14">
-        <p className="eyebrow">Demande de devis</p>
-        <h1 className="mt-3 font-display text-3xl font-extrabold tracking-tight text-indigo sm:text-4xl">Décrivez votre projet.</h1>
+        <h1 className="mt-3 font-display text-3xl font-extrabold tracking-tight text-indigo sm:text-4xl">Décrivez votre projet</h1>
         <p className="mt-2 text-ink-muted">Quatre étapes, deux minutes, sans création de compte.</p>
 
         <RappelRapide refProspect={params.get('ref')} source={params.get('utm_source')} />
@@ -579,7 +577,7 @@ export default function Devis() {
             <div className="sticky bottom-0 z-20 -mx-6 -mb-6 mt-10 flex items-center justify-between gap-4 rounded-b-2xl border-t border-ink-line bg-white/95 px-6 pt-4 backdrop-blur md:-mx-8 md:-mb-8 md:px-8" style={{ paddingBottom: 'max(1rem, env(safe-area-inset-bottom))' }}>
               {step > 0 ? <button type="button" onClick={back} className="font-semibold text-ink-muted hover:text-indigo">Retour</button> : <span />}
               <button type="submit" className="btn-primary" disabled={sending}>
-                {sending ? sendMsg || 'Envoi…' : step < 3 ? <>Continuer <Arrow /></> : 'Envoyer ma demande'}
+                {sending ? sendMsg || 'Envoi…' : step < 3 ? 'Continuer' : 'Envoyer ma demande'}
               </button>
             </div>
           </form>

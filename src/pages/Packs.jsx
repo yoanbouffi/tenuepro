@@ -21,9 +21,8 @@ export default function Packs() {
     <>
       <section className="bg-paper pt-16">
         <div className="wrap py-14 md:py-20">
-          <p className="eyebrow">Packs & tarifs</p>
           <h1 className="mt-4 max-w-3xl font-display text-4xl font-extrabold leading-[1.04] tracking-tight text-indigo sm:text-5xl">
-            Équiper une équipe, à prix connu d’avance.
+            Équiper une équipe, à prix connu d’avance
           </h1>
           <p className="lead mt-5 max-w-2xl">
             Six formules pensées pour les professionnels. Prix nets par pièce, textile et marquage compris, dégressifs selon la quantité.
@@ -42,7 +41,7 @@ export default function Packs() {
       {/* Grille récapitulative */}
       <section className="bg-white">
         <div className="wrap pb-20">
-          <SectionHead eyebrow="Récapitulatif" title="Prix nets par pièce." />
+          <SectionHead eyebrow="Récapitulatif" title="Prix nets par pièce" />
           <div className="mt-8 overflow-x-auto rounded-xl border border-ink-line">
             <table className="w-full min-w-[640px] text-left text-sm">
               <caption className="sr-only">Prix des packs par pièce selon la quantité</caption>
@@ -87,7 +86,7 @@ export default function Packs() {
             <SectionHead eyebrow="Sur mesure" title="Aucun pack ne correspond ?">
               {`Composez votre commande librement, dès ${MINIMUM_PIECES} pièces par modèle et par couleur : chemises, vestes, sweats, sacs, plusieurs emplacements, plusieurs techniques.`}
             </SectionHead>
-            <Link to="/devis" className="btn-primary mt-8">Composer ma demande <Arrow /></Link>
+            <Link to="/devis" className="btn-primary mt-8">Composer ma demande</Link>
           </div>
           <div className="grid grid-cols-3 gap-3">
             {['chemise', 'veste', 'totebag'].map((k) => (
@@ -99,7 +98,7 @@ export default function Packs() {
 
       <section className="bg-white">
         <div className="wrap grid gap-10 py-20 md:grid-cols-[1fr_2fr]">
-          <SectionHead eyebrow="Questions" title="Bon à savoir." />
+          <SectionHead eyebrow="Questions" title="Ce qu’il faut savoir avant de commander" />
           <Faq items={FAQ} />
         </div>
       </section>

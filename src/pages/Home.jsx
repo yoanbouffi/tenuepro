@@ -46,7 +46,7 @@ function Tarifs({ PACKS, PALIERS, SEUIL_DEVIS }) {
     <section id="tarifs" className="scroll-mt-20 bg-white">
       <div className="wrap grid gap-12 py-20 md:py-28 lg:grid-cols-[0.9fr_1.4fr]">
         <div>
-          <h2 className="h-section">Plus vous commandez, moins vous payez.</h2>
+          <h2 className="h-section">Plus vous commandez, moins vous payez</h2>
           <p className="lead mt-5 max-w-md">Prix nets par pièce, textile et marquage compris. Choisissez une quantité pour voir le prix de chaque pack.</p>
           <div role="radiogroup" aria-label="Quantité commandée" className="mt-8 inline-grid grid-cols-4 rounded-full bg-paper p-1">
             {PALIERS.map((q, j) => (
@@ -57,7 +57,7 @@ function Tarifs({ PACKS, PALIERS, SEUIL_DEVIS }) {
             ))}
           </div>
           <p className="mt-4 text-sm text-ink-muted">Au-delà de {SEUIL_DEVIS} pièces, prix sur devis.</p>
-          <Link to="/packs" className="btn-link mt-8">Détail des packs et options <Arrow /></Link>
+          <Link to="/packs" className="btn-link mt-8">Détail des packs et options</Link>
         </div>
         <ul className="divide-y divide-ink-line border-y border-ink-line">
           {PACKS.map((p) => {
@@ -101,7 +101,7 @@ export default function Home() {
           <div className="absolute inset-0 bg-gradient-to-r from-[#120c3f]/90 via-[#120c3f]/55 to-transparent" aria-hidden="true" />
           <div className="relative flex min-h-[620px] flex-col justify-end px-6 pb-8 pt-28 sm:px-10 md:min-h-[680px] md:px-14 md:pb-12">
             <h1 className="max-w-[13ch] font-display text-[2.7rem] font-extrabold leading-[0.98] tracking-[-0.03em] text-white sm:text-6xl lg:text-[5rem]">
-              Les tenues de vos équipes, à vos couleurs.
+              Les tenues de vos équipes, à vos couleurs
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/85">
               Polos, vestes, maillots, tabliers : un seul interlocuteur à La Réunion, de la maquette de votre logo à la livraison.
@@ -134,8 +134,8 @@ export default function Home() {
       <section className="bg-paper">
         <div className="wrap py-20 md:py-28">
           <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
-            <h2 className="h-section max-w-xl">Une tenue pensée pour chaque métier.</h2>
-            <Link to="/solutions" className="btn-link shrink-0">Toutes les solutions <Arrow /></Link>
+            <h2 className="h-section max-w-xl">Une tenue pensée pour chaque métier</h2>
+            <Link to="/solutions" className="btn-link shrink-0">Toutes les solutions</Link>
           </div>
           <div className="mt-12 grid gap-4 md:grid-cols-4 md:grid-rows-[300px_300px]">
             {grands.map((m, k) => (
@@ -173,7 +173,7 @@ export default function Home() {
       {/* ── Techniques ───────────────────────────────────────────── */}
       <section id="techniques" className="scroll-mt-20 bg-paper">
         <div className="wrap py-20 md:py-28">
-          <h2 className="h-section max-w-2xl">La bonne technique pour votre logo.</h2>
+          <h2 className="h-section max-w-2xl">La bonne technique pour votre logo</h2>
           <p className="lead mt-5 max-w-2xl">Broderie, flocage ou impression DTF : nous vous conseillons selon le logo, la pièce et son usage. Une même commande peut combiner plusieurs techniques.</p>
           <div className="mt-12 grid gap-10 md:grid-cols-3 md:gap-6">
             {TECHNIQUES.map((t) => (
@@ -193,7 +193,7 @@ export default function Home() {
         <div className="wrap py-20 md:py-28">
           <div className="grid gap-10 lg:grid-cols-[0.8fr_1.6fr]">
             <div>
-              <h2 className="h-section">De votre logo à la tenue livrée.</h2>
+              <h2 className="h-section">De votre logo à la tenue livrée</h2>
               <p className="lead mt-5">Vous validez chaque étape avant que nous passions à la suivante. Chaque pièce est fabriquée avec soin et contrôlée une à une par TenuePro.</p>
             </div>
             <ol className="grid gap-px overflow-hidden rounded-[22px] bg-ink-line sm:grid-cols-2">
@@ -212,7 +212,7 @@ export default function Home() {
       {/* ── Questions ────────────────────────────────────────────── */}
       <section className="bg-white">
         <div className="wrap grid gap-10 pb-20 md:grid-cols-[0.8fr_1.6fr] md:pb-28">
-          <h2 className="h-section">Avant de commander</h2>
+          <h2 className="h-section">Vos questions avant de commander</h2>
           <Faq items={FAQ} />
         </div>
       </section>
@@ -221,7 +221,7 @@ export default function Home() {
       <section className="bg-white px-3 pb-3 sm:px-4 sm:pb-4">
         <div className="mx-auto grid max-w-[1400px] items-center gap-8 overflow-hidden rounded-[28px] bg-indigo px-6 py-14 sm:px-10 md:grid-cols-[1.3fr_1fr] md:px-14 md:py-20">
           <div>
-            <h2 className="font-display text-4xl font-extrabold leading-[1.02] tracking-[-0.02em] text-white md:text-5xl">Votre devis en deux minutes.</h2>
+            <h2 className="font-display text-4xl font-extrabold leading-[1.02] tracking-[-0.02em] text-white md:text-5xl">Votre devis en deux minutes</h2>
             <p className="mt-4 max-w-lg text-lg text-indigo-soft">Décrivez vos pièces et vos quantités. Vous recevez un devis détaillé et une maquette de votre logo, sans engagement.</p>
           </div>
           <div className="flex flex-col gap-3 sm:flex-row md:justify-end">

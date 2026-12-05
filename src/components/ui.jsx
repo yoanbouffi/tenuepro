@@ -5,8 +5,7 @@ import { useOffre } from '../content/OffreContext'
 export function SectionHead({ eyebrow, title, children, align = 'left', className = '' }) {
   return (
     <div className={`${align === 'center' ? 'mx-auto text-center' : ''} max-w-2xl ${className}`}>
-      {eyebrow && <p className="eyebrow">{eyebrow}</p>}
-      <h2 className="h-section mt-3">{title}</h2>
+      <h2 className="h-section">{title}</h2>
       {children && <p className="lead mt-4">{children}</p>}
     </div>
   )
@@ -32,8 +31,8 @@ export function Bandeau({ m, grand = false }) {
 
 export function Etiquette({ children, className = '' }) {
   return (
-    <span className={`absolute bottom-4 left-4 inline-flex items-center gap-2 rounded-full bg-white/95 px-3 py-1.5 text-xs font-semibold text-indigo shadow-sm ${className}`}>
-      <span className="h-2 w-2 rounded-full bg-signal" aria-hidden="true" />{children}
+    <span className={`absolute bottom-4 left-4 inline-flex items-center rounded-md bg-white/95 px-3 py-1.5 text-xs font-semibold text-indigo shadow-sm ${className}`}>
+      {children}
     </span>
   )
 }
@@ -110,7 +109,7 @@ export function CtaBand() {
           <h2 className="font-display text-3xl font-extrabold text-white md:text-4xl">Un projet de tenues pour vos équipes ?</h2>
           <p className="mx-auto mt-4 max-w-xl text-indigo-soft">Décrivez-le en deux minutes. Vous recevez un devis détaillé et une maquette de votre logo.</p>
           <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-            <Link to="/devis" className="btn-gold">Demander un devis <Arrow /></Link>
+            <Link to="/devis" className="btn-gold">Demander un devis</Link>
             <a href={CONTACT.telHref} className="btn-secondary">Appeler le {CONTACT.tel}</a>
           </div>
         </div>

@@ -9,16 +9,15 @@ export default function Solutions() {
     <>
       <section className="bg-paper pt-16">
         <div className="wrap py-14 md:py-20">
-          <p className="eyebrow">Solutions par métier</p>
           <h1 className="mt-4 max-w-3xl font-display text-4xl font-extrabold leading-[1.04] tracking-tight text-indigo sm:text-5xl">
-            La bonne tenue pour votre activité.
+            La bonne tenue pour votre activité
           </h1>
           <p className="lead mt-5 max-w-2xl">
             Chaque métier a ses contraintes : lavages fréquents, soleil, chantier, image de marque. Voici ce que nous recommandons, secteur par secteur.
           </p>
-          <nav className="mt-8 flex flex-wrap gap-2" aria-label="Métiers">
+          <nav className="mt-8 flex flex-wrap gap-x-6 gap-y-2" aria-label="Métiers">
             {METIERS.map((m) => (
-              <a key={m.id} href={`#${m.id}`} className="rounded-full border border-ink-line bg-white px-4 py-2 text-sm font-medium text-indigo hover:border-indigo">{m.nom}</a>
+              <a key={m.id} href={`#${m.id}`} className="text-sm font-medium text-indigo underline decoration-ink-line underline-offset-4 hover:decoration-indigo">{m.nom}</a>
             ))}
           </nav>
         </div>
@@ -48,7 +47,7 @@ export default function Solutions() {
                     <p className="mt-1 font-display text-xl font-bold text-indigo">dès {euro(prix)} / {pack.unite || 'pièce'}</p>
                   </div>
                   <div className="mt-6 flex flex-col gap-3 sm:flex-row">
-                    <Link to={`/devis?pack=${pack.id}&secteur=${encodeURIComponent(m.secteur)}`} className="btn-primary">Demander un devis <Arrow /></Link>
+                    <Link to={`/devis?pack=${pack.id}&secteur=${encodeURIComponent(m.secteur)}`} className="btn-primary">Demander un devis</Link>
                     <Link to="/packs" className="btn-outline">Comparer les packs</Link>
                   </div>
                 </div>

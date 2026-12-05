@@ -20,7 +20,7 @@
   .lead { @apply text-base md:text-lg text-ink-muted leading-relaxed; }
 
   /* Le « fil » : pointillé doré, motif de la marque */
-  .stitch { border-left: 2px solid #E2E3EC; }
+  .stitch { }
   .stitch-top { border-top: 1px solid #E2E3EC; }
   .stitch-frame { display: none; }
 
