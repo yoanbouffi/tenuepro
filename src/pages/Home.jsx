@@ -41,7 +41,7 @@ function DevisRapide({ minimum }) {
 
 /** Tarifs : un sélecteur de quantité qui met à jour toute la grille */
 function Tarifs({ PACKS, PALIERS, SEUIL_DEVIS }) {
-  const [i, setI] = useState(0)
+  const [i, setI] = useState(PALIERS.length - 1)
   return (
     <section id="tarifs" className="scroll-mt-20 bg-white">
       <div className="wrap grid gap-12 py-20 md:py-28 lg:grid-cols-[0.9fr_1.4fr]">
@@ -72,7 +72,7 @@ function Tarifs({ PACKS, PALIERS, SEUIL_DEVIS }) {
                   </div>
                   <p className="text-right">
                     <span className="block font-display text-2xl font-extrabold tabular-nums text-indigo">{euro(prix)}</span>
-                    <span className="text-xs text-ink-muted">/ {p.unite || 'pièce'}</span>
+                    <span className="text-xs text-ink-muted">/ {p.unite || 'pièce'} dès {PALIERS[i]} pièces</span>
                   </p>
                 </Link>
               </li>
