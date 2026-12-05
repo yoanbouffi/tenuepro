@@ -375,10 +375,14 @@ export default function Devis() {
           )}
 
           <div className="flex flex-col items-start gap-3 sm:flex-row sm:items-center sm:justify-between">
-            <p className="text-sm text-ink-muted">
-              {total > 0 ? <><strong className="text-ink">{total} pièces</strong>{packIntact && <> · dès {euro((pack.paliers.filter(([q]) => qtePack >= q).pop() || pack.paliers[0])[1])} / {pack.unite || 'pièce'}</>} · </> : null}
-              Sans engagement.
-            </p>
+            <div className="text-sm text-ink-muted">
+              {total > 0 && (
+                <p className="text-base text-ink">Votre demande : <strong>{total} pièces au total</strong>
+                  {packIntact && <> · à partir de {euro((pack.paliers.filter(([q]) => qtePack >= q).pop() || pack.paliers[0])[1])} / {pack.unite || 'pièce'}</>}
+                </p>
+              )}
+              <p className="mt-1">Devis gratuit, sans engagement.</p>
+            </div>
             <button type="submit" className="btn-primary w-full sm:w-auto" disabled={sending}>
               {sending ? sendMsg || 'Envoi…' : 'Recevoir mon devis'}
             </button>
