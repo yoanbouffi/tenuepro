@@ -382,6 +382,7 @@ export default function Devis() {
                 </p>
               )}
               <p className="mt-1">Devis gratuit, sans engagement.</p>
+              <p className="mt-1 text-xs">Vos informations servent uniquement à établir et suivre votre devis. <Link to="/mentions-legales" className="underline hover:text-indigo">Confidentialité</Link></p>
             </div>
             <button type="submit" className="btn-primary w-full sm:w-auto" disabled={sending}>
               {sending ? sendMsg || 'Envoi…' : 'Recevoir mon devis'}

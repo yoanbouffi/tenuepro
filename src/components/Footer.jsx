@@ -36,7 +36,10 @@ export default function Footer() {
       <div className="border-t border-ink-line">
         <div className="wrap flex flex-col gap-2 py-5 text-xs text-ink-muted sm:flex-row sm:justify-between">
           <span>© {new Date().getFullYear()} TenuePro — Nexova EI</span>
-          <Link to="/cgv" className="hover:text-indigo">Conditions générales de vente</Link>
+          <span className="flex gap-5">
+            <Link to="/mentions-legales" className="hover:text-indigo">Mentions légales et confidentialité</Link>
+            <Link to="/cgv" className="hover:text-indigo">Conditions générales de vente</Link>
+          </span>
         </div>
       </div>
     </footer>

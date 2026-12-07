@@ -7,6 +7,7 @@ import Packs from './pages/Packs'
 import Solutions from './pages/Solutions'
 import Devis from './pages/Devis'
 import CGV from './pages/CGV'
+import MentionsLegales from './pages/MentionsLegales'
 import { OffreProvider } from './content/OffreContext'
 import { SITE_URL, seoFor } from './seo'
 
@@ -51,6 +52,7 @@ export function AppRoutes() {
           <Route path="/realisations"  element={<Navigate to="/solutions" replace />} />
           <Route path="/devis"         element={<Devis />} />
           <Route path="/cgv"           element={<CGV />} />
+          <Route path="/mentions-legales" element={<MentionsLegales />} />
           <Route path="*"              element={<Navigate to="/" replace />} />
         </Routes>
       </main>

@@ -1,9 +1,9 @@
-import { Link } from 'react-router-dom'
+import LegalPage from '../components/LegalPage'
 
 const sections = [
   {
     title: '1. Objet',
-    content: `Les présentes Conditions Générales de Vente (CGV) régissent l'ensemble des relations commerciales entre TenuePro, prestataire spécialisé en marquage textile (broderie et flocage), basé à La Réunion, ci-après dénommé « le Prestataire », et tout client professionnel ou toute entité passant commande, ci-après dénommé « le Client ».
+    content: `Les présentes Conditions Générales de Vente (CGV) régissent l'ensemble des relations commerciales entre TenuePro, prestataire spécialisé en marquage textile (broderie, flocage et impression DTF), basé à La Réunion, ci-après dénommé « le Prestataire », et tout client professionnel ou toute entité passant commande, ci-après dénommé « le Client ».
 
 Toute commande implique l'acceptation pleine et entière des présentes CGV, qui prévalent sur tout autre document du Client.`,
   },
@@ -81,47 +81,11 @@ Pour les acheteurs publics, les modalités de paiement suivent les règles appli
 
 export default function CGV() {
   return (
-    <div className="min-h-screen bg-gray-50 pt-20">
-      {/* Header */}
-      <div className="bg-white border-b border-gray-100">
-        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-          <Link to="/" className="inline-flex items-center gap-2 text-sm text-gray-500 hover:text-[#7C3AED] transition-colors mb-6">
-            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={2}>
-              <path strokeLinecap="round" strokeLinejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
-            </svg>
-            Retour à l'accueil
-          </Link>
-          <h1 className="text-3xl font-extrabold text-gray-900 mb-2">Conditions Générales de Vente</h1>
-          <p className="text-gray-500 text-sm">TenuePro — Marquage textile professionnel à La Réunion</p>
-          <p className="text-gray-400 text-sm mt-1">Version en vigueur au 1er janvier 2026</p>
-        </div>
-      </div>
-
-      {/* Contenu */}
-      <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="bg-white rounded-2xl shadow-sm border border-gray-100 divide-y divide-gray-100">
-          {sections.map((section) => (
-            <div key={section.title} className="px-8 py-7">
-              <h2 className="text-base font-bold text-gray-900 mb-3">{section.title}</h2>
-              <div className="text-sm text-gray-600 leading-relaxed whitespace-pre-line">{section.content}</div>
-            </div>
-          ))}
-        </div>
-
-        {/* Contact */}
-        <div className="mt-8 bg-violet-50 border border-violet-100 rounded-2xl px-8 py-6">
-          <h3 className="font-semibold text-gray-900 mb-1">Une question sur nos CGV ?</h3>
-          <p className="text-sm text-gray-600 mb-3">Contactez-nous par email ou téléphone, nous vous répondons sous 24h.</p>
-          <div className="flex flex-wrap gap-4 text-sm">
-            <a href="mailto:contact@tenuepro.re" className="text-[#7C3AED] font-medium hover:underline">contact@tenuepro.re</a>
-            <a href="tel:+262692105217" className="text-[#7C3AED] font-medium hover:underline">0692 10 52 17</a>
-          </div>
-        </div>
-
-        <p className="text-center text-xs text-gray-400 mt-8">
-          © 2026 TenuePro. Tous droits réservés.
-        </p>
-      </div>
-    </div>
+    <LegalPage
+      title="Conditions générales de vente"
+      subtitle="TenuePro — Marquage textile professionnel à La Réunion"
+      updated="Version en vigueur au 1er janvier 2026"
+      sections={sections}
+    />
   )
 }

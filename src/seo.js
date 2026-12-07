@@ -22,6 +22,10 @@ export const SEO = {
     title: 'Conditions générales de vente | TenuePro',
     description: 'Conditions générales de vente de TenuePro, marquage textile à La Réunion.',
   },
+  '/mentions-legales': {
+    title: 'Mentions légales et confidentialité | TenuePro',
+    description: 'Éditeur, hébergement et traitement des données personnelles du site TenuePro, tenues professionnelles personnalisées à La Réunion.',
+  },
 }
 
 export const PAGES_PUBLIQUES = Object.keys(SEO)
